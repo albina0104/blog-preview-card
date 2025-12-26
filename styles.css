@@ -1,4 +1,108 @@
+@font-face {
+  font-family: 'Figtree';
+  src: url('./assets/fonts/Figtree-VariableFont_wght.woff2') format(woff2);
+  font-weight: 300 900;
+  font-style: normal;
+}
+
+:root {
+  --yellow: #F4d04E;
+  --gray-950: #111111;
+  --gray-500: #6B6B6B;
+  --white: #FFFFFF;
+  --black: #000000;
+
+  font-family: "Figtree", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 500;
+  font-style: normal;
+  color: var(--gray-950);
+  line-height: 1.5;
+
+  background-color: var(--yellow);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  min-height: 100dvh;
+}
+
+.card {
+  width: 20.438rem;
+  padding: 1.5rem;
+  border: 0.063rem solid var(--gray-950);
+  border-radius: 1.25rem;
+  box-shadow: 0.5rem 0.5rem var(--black);
+  background-color: var(--white);
+}
+
+.card__image-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 12.5rem;
+  overflow: hidden;
+  border-radius: 0.625rem;
+}
+
+.card__tag {
+  display: block;
+  width: fit-content;
+  margin-top: 1.5rem;
+  padding: 0.25rem 0.75rem;
+  font-size: 0.75rem;
+  font-weight: 800;
+  background-color: var(--yellow);
+  border-radius: 0.25rem;
+}
+
+.card__publish-date {
+  display: block;
+  margin-top: 0.75rem;
+  font-size: 0.75rem;
+}
+
+.card__title {
+  margin-top: 0.75rem;
+  font-size: 1.25rem;
+  font-weight: 800;
+}
+
+.card__description {
+  margin-top: 0.75rem;
+  font-size: 0.875rem;
+  color: var(--gray-500);
+}
+
+.card__footer {
+  display: flex;
+  align-items: center;
+  margin-top: 1.5rem;
+}
+
+.card__author-avatar {
+  width: 2rem;
+  height: 2rem;
+}
+
+.card__author-name {
+  margin-left: 0.75rem;
+  font-size: 0.875rem;
+  font-weight: 800;
+}
+
 .attribution {
+  margin-top: 2rem;
   font-size: 11px;
   text-align: center;
 }
