@@ -89,6 +89,17 @@ body {
   font-weight: 800;
 }
 
+.card__link {
+  text-decoration: none;
+  color: var(--gray-950);
+}
+
+@media (hover: hover) {
+  .card__link:hover {
+    color: var(--yellow);
+  }
+}
+
 .card__description {
   margin-top: 0.75rem;
   font-size: clamp(0.875rem, calc(0.875rem + ((1vw - 0.234375rem) * 22.2222)), 1rem);
@@ -119,5 +130,11 @@ body {
 }
 
 .attribution a {
-  color: hsl(228, 45%, 44%);
+  color: var(--gray-950)
+}
+
+@media (hover: hover) {
+  .attribution a:hover {
+    color: var(--gray-500);
+  }
 }
